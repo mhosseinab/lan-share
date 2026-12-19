@@ -1,0 +1,7 @@
+/lan-share
+/lan-share-linux-*
+/dist/
+/coverage.out
+*.test
+.env
+.DS_Store
